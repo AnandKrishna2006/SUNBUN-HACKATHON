@@ -1,0 +1,16 @@
+ticket_id,customer_id,site_id,issue_category,description,status,date_created
+401,2,102,"Communication Loss","My inverter is not reporting data to the app.","Open",2024-07-02
+402,5,105,"Production Issue","My system seems to be producing less than usual, even on sunny days.","In Progress",2024-07-03
+403,9,109,"System Not Working","The whole system is offline. The breaker might have tripped but I'm not sure.","Open",2024-07-051771697021,7,107,System Not Working,hwllo,Open,2026-02-21
+1771700060,9,109,Battery Issue,hello,Open,2026-02-22
+1771700850,,,Production Issue,hxua,Open,2026-02-22
+1771872775,7,107,Production Issue,wdced,Open,2026-02-24
+1771875260,8,108,System Not Working,cxsc,Open,2026-02-24
+1771875318,,,Production Issue,2,Open,2026-02-24
+1771878069,8,108,Other,ascsc,Open,2026-02-24
+1771903403,8,108,Communication Loss,cs,Open,2026-02-24
+1771905137,8,108,System Not Working,sc,Open,2026-02-24
+1772026021,6,106,Production Issue,not working,Open,2026-02-25
+1772027855,6,106,Battery Issue,charging issue,Open,2026-02-25
+1772028115,6,106,Battery Issue,not charging,Open,2026-02-25
+1772028240,6,106,Battery Issue,not charging,Open,2026-02-25
